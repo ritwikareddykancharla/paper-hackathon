@@ -1,36 +1,56 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Paper Studio — Paper × MCP hackathon
 
-## Getting Started
+**Paper Studio** is a hackathon submission: multiple AI agents collaborate on one [Paper](https://paper.design) canvas via MCP (brand → designers → critic → engineer), then ship a real landing page and a Remotion trailer.
 
-First, run the development server:
+Full judge-facing narrative, flow diagram, and agent tool table: **[SUBMISSION.md](./SUBMISSION.md)**.
+
+## Stack
+
+| Area | Tech |
+|------|------|
+| Site | Next.js 16, React 19, Tailwind CSS v4, TypeScript |
+| Video | Remotion 4 (`video/`) — motion trailer + VO + music bed |
+
+## Repo map
+
+| Path | Purpose |
+|------|---------|
+| `app/`, `components/` | Production landing (Hero, Features, Gallery, CTA, nav) |
+| `design-brief.json` | Brand tokens — palette, type, spacing, artboard roles |
+| `CRITIC-REPORT.md` | Design critic output (grades, polish notes) |
+| `ENGINEER-LOG.md` | Paper → React traceability |
+| `VIDEO-SCRIPT.md`, `SOCIAL-POSTS.md` | Demo script and social copy |
+| `video/` | Remotion project; renders to `video/out/` |
+
+## Run the site
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm run build   # production build
+npm run lint
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Run / render the trailer
 
-## Learn More
+```bash
+cd video
+npm install
+npm run dev              # Remotion Studio
+npm run render:launch    # e.g. out/paper-studio-launch.mp4
+```
 
-To learn more about Next.js, take a look at the following resources:
+Voiceover and bed generation (if you use the provided scripts): see `video/package.json` (`vo`, `bed`).
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Design direction
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+**Signage** mood: ink (`#0A0A0A`) and chrome yellow (`#FFD400`) on white; Inter (display/body), Instrument Serif (editorial), JetBrains Mono (meta). Details live in `design-brief.json`.
 
-## Deploy on Vercel
+## License / usage
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Private hackathon project unless you add a license.
