@@ -5,15 +5,19 @@
   "description": "30s motion-graphics trailer for Paper Studio (hackathon submission).",
   "scripts": {
     "dev": "remotion studio",
-    "build": "remotion render Main out/paper-studio-30s.mp4",
+    "build": "remotion render Main out/paper-studio-launch.mp4",
+    "render:silent": "remotion render Main out/paper-studio-30s.mp4",
+    "render:launch": "remotion render Main out/paper-studio-launch.mp4",
+    "vo": "node scripts/generate-voiceover.mjs",
+    "bed": "node scripts/generate-music-bed.mjs",
     "still": "remotion still Main out/paper-studio-poster.png --frame=810"
   },
   "dependencies": {
-    "@remotion/cli": "^4.0.441",
-    "@remotion/google-fonts": "^4.0.441",
+    "@remotion/cli": "4.0.450",
+    "@remotion/google-fonts": "4.0.450",
     "react": "18.3.1",
     "react-dom": "18.3.1",
-    "remotion": "^4.0.441"
+    "remotion": "4.0.450"
   },
   "devDependencies": {
     "@types/react": "^18.3.12",
