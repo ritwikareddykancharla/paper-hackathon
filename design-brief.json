@@ -1,0 +1,34 @@
+{
+  "product": "Paper Connected Canvas",
+  "tagline": "AI agents that design on your canvas via MCP",
+  "mood": "signage",
+  "moodNote": "Swiss exhibition poster — ink + chrome yellow on pure white. Bold, authoritative, gallery-grade.",
+  "palette": {
+    "ground": "#FFFFFF",
+    "ink": "#0A0A0A",
+    "accent": "#FFD400",
+    "ash": "#6B6B6B",
+    "hairline": "#EDEDED",
+    "signal": "#E11D1D"
+  },
+  "type": {
+    "display": { "family": "Inter", "weight": 900, "tracking": "-0.04em", "sizes": { "hero": 120, "section": 64 } },
+    "editorial": { "family": "Instrument Serif", "weight": 400, "italic": true, "sizes": { "lg": 48, "md": 32 } },
+    "body": { "family": "Inter", "weight": 400, "sizes": { "md": 18, "sm": 16 }, "lineHeight": 1.5 },
+    "meta": { "family": "JetBrains Mono", "weight": 500, "size": 12, "tracking": "0.12em", "case": "upper" }
+  },
+  "spacing": { "unit": 8, "scale": [4, 8, 12, 16, 24, 32, 48, 64, 96, 128] },
+  "radius": { "sm": 4, "md": 8, "pill": 999 },
+  "voice": "confident, typographic, terminal-curious with a human serif whisper",
+  "artboards": {
+    "hero":     { "id": "4K-0", "role": "headline + primary CTA + live agent indicator" },
+    "features": { "id": "4V-0", "role": "3 feature cards: Multi-Agent Flow / MCP-Native / Shader-Powered" },
+    "gallery":  { "id": "5C-0", "role": "4 tiles showcasing agent personalities / shader swatches" },
+    "cta":      { "id": "5P-0", "role": "closer: 'Start a flow' + credits ribbon" }
+  },
+  "rules": {
+    "dontSayFigma": true,
+    "defaultGround": "#FFFFFF",
+    "oneIntenseColorMoment": "chrome yellow is the single loud voice; signal red used once only"
+  }
+}
