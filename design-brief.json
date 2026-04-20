@@ -29,6 +29,7 @@
   "rules": {
     "dontSayFigma": true,
     "defaultGround": "#FFFFFF",
-    "oneIntenseColorMoment": "chrome yellow is the single loud voice; signal red used once only"
+    "oneIntenseColorMoment": "chrome yellow is the single loud voice; signal red used once only",
+    "shaderArtworkException": "gallery shader tiles may exceed the brand palette (green, red, etc.) because they are product content (shader samples), not brand chrome"
   }
 }
